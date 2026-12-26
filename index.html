@@ -384,43 +384,54 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
 
                     <!-- PROJECT 1 -->
-                    <article class="wow animate__animated animate__fadeInUp project-glass-card group"
+                    <article class="wow animate__animated animate__fadeInUp project-glass-card group flex flex-col"
                         data-wow-delay="0.1s">
 
                         <div class="project-image-wrapper">
 
                             <img
-                                src="assets/images/p1.png"
-                                alt="Academic Management Backend project preview"
+                                src="assets/images/projects/ai-sign-language.jpg"
+                                alt="AI Sign Language Application 3D avatar and speech recognition interface preview"
                                 class="project-image"
                                 loading="lazy"
+                                referrerpolicy="no-referrer"
                             >
 
                             <div class="project-image-overlay"></div>
 
                             <span class="project-category">
-                                <i class="fa-solid fa-graduation-cap mr-2"></i>
-                                System Engine
+                                <i class="fa-solid fa-hands mr-2" aria-hidden="true"></i>
+                                AI / Accessibility
                             </span>
 
                         </div>
 
-                        <div class="p-6">
+                        <div class="p-6 flex flex-col flex-1">
 
-                            <h4 class="text-xl font-bold text-white mb-3 group-hover:text-indigo-400 transition-colors duration-300">
-                                M-Care Pharmacy
+                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors duration-300">
+                                AI Sign Language Application
                             </h4>
 
-                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                                Academic record management platform built with OOP PHP
-                                and MySQL. Designed to handle student records, grading
-                                workflows, and role-based access.
+                            <p class="text-[11px] font-mono text-indigo-300 mb-3">
+                                Status: Prototype / In Development
                             </p>
 
-                            <div class="flex flex-wrap gap-2">
-                                <span class="project-tech">PHP 8</span>
-                                <span class="project-tech">MySQL PDO</span>
-                                <span class="project-tech">RBAC</span>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                An AI-powered communication solution bridging barriers between speaking individuals and sign language users through speech recognition and a 3D animated avatar.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="project-tech">Artificial Intelligence</span>
+                                <span class="project-tech">Python</span>
+                                <span class="project-tech">Speech Recognition</span>
+                                <span class="project-tech">3D Avatar</span>
+                                <span class="project-tech">AI Integration</span>
+                            </div>
+
+                            <div class="mt-auto pt-4 border-t border-slate-800/80">
+                                <button type="button" onclick="openModal('signLanguageModal')" class="text-xs font-mono text-indigo-300 hover:text-white inline-flex items-center gap-2 transition-colors">
+                                    View Project Overview <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                                </button>
                             </div>
 
                         </div>
@@ -428,43 +439,54 @@
 
 
                     <!-- PROJECT 2 -->
-                    <article class="wow animate__animated animate__fadeInUp project-glass-card group"
+                    <article class="wow animate__animated animate__fadeInUp project-glass-card group flex flex-col"
                         data-wow-delay="0.2s">
 
                         <div class="project-image-wrapper">
 
                             <img
-                                src="assets/images/projects/api-infrastructure.jpg"
-                                alt="Secure API and Data Layer project preview"
+                                src="assets/images/projects/gps-tracking-system.jpg"
+                                alt="Automatic GPS Tracking System dark map dashboard preview"
                                 class="project-image"
                                 loading="lazy"
+                                referrerpolicy="no-referrer"
                             >
 
                             <div class="project-image-overlay"></div>
 
                             <span class="project-category">
-                                <i class="fa-solid fa-network-wired mr-2"></i>
-                                API Infrastructure
+                                <i class="fa-solid fa-location-crosshairs mr-2" aria-hidden="true"></i>
+                                GPS / Tracking Solutions
                             </span>
 
                         </div>
 
-                        <div class="p-6">
+                        <div class="p-6 flex flex-col flex-1">
 
-                            <h4 class="text-xl font-bold text-white mb-3 group-hover:text-indigo-400 transition-colors duration-300">
-                                Secure API &amp; Data Layer
+                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors duration-300">
+                                Automatic GPS Tracking System
                             </h4>
 
-                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                                Lightweight REST API service designed for web and
-                                mobile applications, with token validation, request
-                                validation, and safer database access.
+                            <p class="text-[11px] font-mono text-slate-400 mb-3">
+                                Location Monitoring Dashboard
                             </p>
 
-                            <div class="flex flex-wrap gap-2">
-                                <span class="project-tech">REST API</span>
-                                <span class="project-tech">PDO Layer</span>
-                                <span class="project-tech">JSON</span>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                An automated GPS tracking solution focused on monitoring geographical locations, processing GPS data, and visualizing tracking information on a digital map dashboard.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="project-tech">GPS Technology</span>
+                                <span class="project-tech">JavaScript</span>
+                                <span class="project-tech">PHP</span>
+                                <span class="project-tech">MySQL</span>
+                                <span class="project-tech">Maps Integration</span>
+                            </div>
+
+                            <div class="mt-auto pt-4 border-t border-slate-800/80">
+                                <button type="button" onclick="openModal('gpsTrackingModal')" class="text-xs font-mono text-indigo-300 hover:text-white inline-flex items-center gap-2 transition-colors">
+                                    View Project Overview <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                                </button>
                             </div>
 
                         </div>
@@ -472,43 +494,55 @@
 
 
                     <!-- PROJECT 3 -->
-                    <article class="wow animate__animated animate__fadeInUp project-glass-card group"
+                    <article class="wow animate__animated animate__fadeInUp project-glass-card group flex flex-col"
                         data-wow-delay="0.3s">
 
                         <div class="project-image-wrapper">
 
                             <img
-                                src="assets/images/projects/cms-engine.jpg"
-                                alt="Custom Modular CMS Engine project preview"
+                                src="assets/images/projects/smart-inventory-assistant.jpg"
+                                alt="AI-Powered Smart Inventory Assistant dashboard with low-stock warnings and WhatsApp alert preview"
                                 class="project-image"
                                 loading="lazy"
+                                referrerpolicy="no-referrer"
                             >
 
                             <div class="project-image-overlay"></div>
 
                             <span class="project-category">
-                                <i class="fa-solid fa-gears mr-2"></i>
-                                Custom CMS Core
+                                <i class="fa-solid fa-boxes-stacked mr-2" aria-hidden="true"></i>
+                                AI / Business Automation
                             </span>
 
                         </div>
 
-                        <div class="p-6">
+                        <div class="p-6 flex flex-col flex-1">
 
-                            <h4 class="text-xl font-bold text-white mb-3 group-hover:text-indigo-400 transition-colors duration-300">
-                                Custom Modular CMS Engine
+                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors duration-300">
+                                AI-Powered Smart Inventory Assistant
                             </h4>
 
-                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                                Modular content management engine using custom routing,
-                                reusable data-access logic, and a structured separation
-                                of application components.
+                            <p class="text-[11px] font-mono text-slate-400 mb-3">
+                                Automated Alerts &amp; Summaries
                             </p>
 
-                            <div class="flex flex-wrap gap-2">
-                                <span class="project-tech">Pure PHP</span>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                                An intelligent inventory solution that monitors stock levels, detects low-stock items, and automatically sends AI-generated restocking summaries via WhatsApp.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="project-tech">Artificial Intelligence</span>
+                                <span class="project-tech">PHP</span>
                                 <span class="project-tech">MySQL</span>
-                                <span class="project-tech">MVC</span>
+                                <span class="project-tech">WhatsApp Automation</span>
+                                <span class="project-tech">REST APIs</span>
+                                <span class="project-tech">JavaScript</span>
+                            </div>
+
+                            <div class="mt-auto pt-4 border-t border-slate-800/80">
+                                <button type="button" onclick="openModal('inventoryAssistantModal')" class="text-xs font-mono text-indigo-300 hover:text-white inline-flex items-center gap-2 transition-colors">
+                                    View Project Overview <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                                </button>
                             </div>
 
                         </div>
@@ -533,14 +567,27 @@
                             Whether you need database design, backend architecture, API development, or help turning an idea into a working system, feel free to reach out.
                         </p>
 
-                        <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 mb-8">
-                            <span class="text-xs text-slate-400 block mb-3 font-mono">DIRECT EMAIL ADDRESS</span>
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-950 p-3 rounded-lg border border-slate-800">
-                                <span id="email-address" class="code-font text-indigo-300 text-sm font-medium break-all">muhammadibrahimmusa.dev@gmail.com</span>
-                                <button type="button" onclick="copyEmail()" class="px-4 py-2 bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 rounded text-xs font-medium transition flex items-center justify-center gap-2 shrink-0">
-                                    <i id="copy-icon" class="fa-regular fa-copy" aria-hidden="true"></i>
-                                    <span id="copy-text">Copy Address</span>
-                                </button>
+                        <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 mb-8 space-y-5">
+                            <div>
+                                <span class="text-xs text-slate-400 block mb-3 font-mono">DIRECT EMAIL ADDRESS</span>
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-950 p-3 rounded-lg border border-slate-800">
+                                    <a href="mailto:clon47@protonmail.com" id="email-address" class="code-font text-indigo-300 hover:text-white text-sm font-medium break-all transition">clon47@protonmail.com</a>
+                                    <button type="button" onclick="copyEmail()" class="px-4 py-2 bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 rounded text-xs font-medium transition flex items-center justify-center gap-2 shrink-0">
+                                        <i id="copy-icon" class="fa-regular fa-copy" aria-hidden="true"></i>
+                                        <span id="copy-text">Copy Address</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <span class="text-xs text-slate-400 block mb-3 font-mono">WHATSAPP</span>
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-950 p-3 rounded-lg border border-slate-800">
+                                    <a href="https://wa.me/2348160460663" target="_blank" rel="noopener noreferrer" class="code-font text-indigo-300 hover:text-white text-sm font-medium transition">+2348160460663</a>
+                                    <a href="https://wa.me/2348160460663" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 rounded text-xs font-medium transition flex items-center justify-center gap-2 shrink-0">
+                                        <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i>
+                                        <span>Chat on WhatsApp</span>
+                                    </a>
+                                </div>
                             </div>
                         </div>
 
@@ -551,37 +598,47 @@
                             <a href="https://www.linkedin.com/in/muhammad-ibrahim-musa-37538b447/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-12 h-12 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
                                 <i class="fa-brands fa-linkedin-in text-xl" aria-hidden="true"></i>
                             </a>
-                            <a href="mailto:muhammadibrahimmusa.dev@gmail.com" aria-label="Email" class="w-12 h-12 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
+                            <a href="mailto:clon47@protonmail.com" aria-label="Email" class="w-12 h-12 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
                                 <i class="fa-regular fa-envelope text-xl" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://wa.me/2348160460663" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-12 h-12 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
+                                <i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
 
                     <div class="wow animate__animated animate__fadeInRight bg-slate-900 p-7 sm:p-9 rounded-xl border border-slate-800">
                         <h4 class="text-xl font-semibold text-white mb-2">Send a Message</h4>
-                        <p class="text-sm text-slate-500 mb-7">Tell me about your project or technical requirements.</p>
+                        <p class="text-sm text-slate-500 mb-7">Tell me about your project or technical requirements. Your enquiry opens pre-filled in WhatsApp.</p>
 
-                        <form id="contact-form" class="space-y-5">
+                        <form id="contact-form" class="space-y-5" novalidate>
                             <div>
-                                <label for="user-name" class="block text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">Your Name</label>
-                                <input type="text" id="user-name" name="name" required autocomplete="name" placeholder="John Doe" class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500 transition text-sm">
+                                <label for="user-name" class="block text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">Full Name</label>
+                                <input type="text" id="user-name" name="name" required autocomplete="name" aria-describedby="error-name" placeholder="John Doe" class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500 transition text-sm">
+                                <p id="error-name" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
                             </div>
                             <div>
-                                <label for="user-email" class="block text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">Your Email</label>
-                                <input type="email" id="user-email" name="email" required autocomplete="email" placeholder="john@example.com" class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500 transition text-sm">
+                                <label for="user-email" class="block text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">Email Address</label>
+                                <input type="email" id="user-email" name="email" required autocomplete="email" aria-describedby="error-email" placeholder="john@example.com" class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500 transition text-sm">
+                                <p id="error-email" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
                             </div>
                             <div>
                                 <label for="user-message" class="block text-xs font-medium text-slate-400 uppercase tracking-wider mb-2">Project Brief / Message</label>
-                                <textarea id="user-message" name="message" rows="5" required placeholder="Briefly describe your backend requirement..." class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500 transition text-sm resize-none"></textarea>
+                                <textarea id="user-message" name="message" rows="5" required aria-describedby="error-message" placeholder="Briefly describe your project requirement..." class="w-full px-4 py-3 rounded-lg bg-slate-950 border border-slate-800 text-white placeholder-slate-600 focus:outline-none focus:border-indigo-500 transition text-sm resize-none"></textarea>
+                                <p id="error-message" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
                             </div>
-                            <button type="submit" class="primary-btn w-full py-3.5 px-6 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition flex items-center justify-center gap-3">
-                                Send Message <i class="fa-solid fa-paper-plane text-xs" aria-hidden="true"></i>
+                            <button type="submit" id="submit-btn" class="primary-btn w-full py-3.5 px-6 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition flex items-center justify-center gap-3 disabled:opacity-70 disabled:cursor-not-allowed">
+                                <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
+                                <span id="submit-btn-text">Send Message</span>
                             </button>
                         </form>
 
-                        <p id="form-notification" role="status" aria-live="polite" class="hidden mt-4 p-3 rounded-lg bg-indigo-950/80 border border-indigo-500/40 text-indigo-200 text-xs text-center">
-                            Your email application is opening with your message.
-                        </p>
+                        <div id="form-notification" role="status" aria-live="polite" class="hidden mt-4 p-4 rounded-lg bg-indigo-950/80 border border-indigo-500/40 text-indigo-200 text-xs text-center space-y-2">
+                            <p id="form-notification-text">WhatsApp is opening with your pre-filled enquiry. Please review and press Send in WhatsApp to complete your message.</p>
+                            <a id="whatsapp-fallback-link" href="https://wa.me/2348160460663" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-indigo-300 hover:text-white underline underline-offset-2 font-medium">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Open WhatsApp manually
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -589,68 +646,138 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="py-8 border-t border-slate-900 bg-slate-950">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-            <p>&copy; <span id="year"></span> Muhammad Ibrahim Musa. All rights reserved.</p>
-            <p class="code-font">Designed &amp; Crafted for Backend Excellence</p>
+    <footer class="py-10 border-t border-slate-900 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-900">
+                <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-xs text-slate-400">
+                    <a href="mailto:clon47@protonmail.com" class="inline-flex items-center gap-2 hover:text-indigo-400 transition break-all">
+                        <i class="fa-regular fa-envelope text-indigo-400" aria-hidden="true"></i>
+                        <span>clon47@protonmail.com</span>
+                    </a>
+                    <a href="https://wa.me/2348160460663" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-indigo-400 transition">
+                        <i class="fa-brands fa-whatsapp text-indigo-400 text-sm" aria-hidden="true"></i>
+                        <span>+2348160460663</span>
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <a href="https://github.com/ibrahari2019-max" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
+                        <i class="fa-brands fa-github text-base" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/muhammad-ibrahim-musa-37538b447/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
+                        <i class="fa-brands fa-linkedin-in text-base" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:clon47@protonmail.com" aria-label="Email" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
+                        <i class="fa-regular fa-envelope text-base" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://wa.me/2348160460663" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-indigo-500 transition">
+                        <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="year"></span> Muhammad Ibrahim Musa. All rights reserved.</p>
+                <p class="code-font">Designed &amp; Crafted for Backend Excellence</p>
+            </div>
         </div>
     </footer>
 
     <!-- PROJECT MODALS -->
-    <div id="academicModal" class="modal-overlay fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="academic-title">
+    <div id="signLanguageModal" class="modal-overlay fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="sign-language-title">
         <div class="bg-slate-900 border border-slate-800 rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-7 relative shadow-2xl animate__animated animate__fadeInUp">
-            <button type="button" onclick="closeModal('academicModal')" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg"></i></button>
-            <div class="flex items-center gap-2 text-indigo-400 text-xs font-mono mb-3"><i class="fa-solid fa-database"></i> DATABASE &amp; LOGIC ARCHITECTURE</div>
-            <h3 id="academic-title" class="text-2xl font-bold text-white mb-5">Academic System Management Backend</h3>
-            <p class="text-sm text-slate-300 leading-relaxed mb-6">This backend system is structured to manage academic relationships involving students, courses, enrolments, grades, and instructors.</p>
-            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800">
-                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-4">Key Technical Features</h5>
+            <button type="button" onclick="closeModal('signLanguageModal')" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i></button>
+            <div class="flex items-center gap-2 text-indigo-400 text-xs font-mono mb-3"><i class="fa-solid fa-hands" aria-hidden="true"></i> ARTIFICIAL INTELLIGENCE / ACCESSIBILITY TECHNOLOGY</div>
+            <h3 id="sign-language-title" class="text-2xl font-bold text-white mb-2">AI Sign Language Application</h3>
+            <p class="text-xs font-mono text-indigo-300 mb-5">Project Status: Prototype / In Development</p>
+            <p class="text-sm text-slate-300 leading-relaxed mb-6">An AI-powered communication solution designed to bridge communication barriers between speaking individuals and people who communicate through sign language. The application explores speech recognition technology combined with a 3D animated avatar to translate spoken communication into visual sign language.</p>
+            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800 mb-6">
+                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-4">Key Features</h5>
                 <ul class="space-y-3 text-slate-400 text-sm">
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Normalized relational database schema.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>PHP PDO transactions for consistent data updates.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Role-based permissions for administrators, teachers, and students.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Password hashing and secure session management.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>AI-powered speech recognition.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Speech-to-text processing.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>3D animated avatar for sign language representation.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Accessible communication experience.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>AI-driven translation workflow.</li>
                 </ul>
             </div>
-            <div class="mt-7 flex justify-end"><button type="button" onclick="closeModal('academicModal')" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg">Close Overview</button></div>
+            <div class="flex flex-wrap gap-2 mb-7">
+                <span class="project-tech">Artificial Intelligence</span>
+                <span class="project-tech">Python</span>
+                <span class="project-tech">Speech Recognition</span>
+                <span class="project-tech">3D Avatar</span>
+                <span class="project-tech">AI Integration</span>
+            </div>
+            <div class="flex justify-end"><button type="button" onclick="closeModal('signLanguageModal')" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg">Close Overview</button></div>
         </div>
     </div>
 
-    <div id="apiModal" class="modal-overlay fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="api-title">
+    <div id="gpsTrackingModal" class="modal-overlay fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="gps-tracking-title">
         <div class="bg-slate-900 border border-slate-800 rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-7 relative shadow-2xl animate__animated animate__fadeInUp">
-            <button type="button" onclick="closeModal('apiModal')" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg"></i></button>
-            <div class="flex items-center gap-2 text-indigo-400 text-xs font-mono mb-3"><i class="fa-solid fa-code"></i> REST &amp; DATA TRANSFER LAYER</div>
-            <h3 id="api-title" class="text-2xl font-bold text-white mb-5">Secure API &amp; PDO Data Layer</h3>
-            <p class="text-sm text-slate-300 leading-relaxed mb-6">A lightweight RESTful service designed to provide consistent endpoints for external applications.</p>
-            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800">
-                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-4">Key Technical Features</h5>
+            <button type="button" onclick="closeModal('gpsTrackingModal')" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i></button>
+            <div class="flex items-center gap-2 text-indigo-400 text-xs font-mono mb-3"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> GPS TECHNOLOGY / TRACKING SOLUTIONS</div>
+            <h3 id="gps-tracking-title" class="text-2xl font-bold text-white mb-5">Automatic GPS Tracking System</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-6">An automated GPS tracking solution designed to monitor geographical locations and provide location information through a digital tracking interface. The system focuses on location monitoring, GPS data processing, and displaying tracking information through an accessible dashboard.</p>
+            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800 mb-6">
+                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-4">Key Features</h5>
                 <ul class="space-y-3 text-slate-400 text-sm">
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Structured JSON request parsing and API responses.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Centralized PDO data-access layer.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Prepared statements to help prevent SQL injection.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Consistent HTTP status-code handling.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>GPS-based location tracking.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Automatic location monitoring.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Location visualization on a digital map.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Tracking information dashboard.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Location data management.</li>
                 </ul>
             </div>
-            <div class="mt-7 flex justify-end"><button type="button" onclick="closeModal('apiModal')" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg">Close Overview</button></div>
+            <div class="flex flex-wrap gap-2 mb-7">
+                <span class="project-tech">GPS Technology</span>
+                <span class="project-tech">JavaScript</span>
+                <span class="project-tech">PHP</span>
+                <span class="project-tech">MySQL</span>
+                <span class="project-tech">Maps Integration</span>
+            </div>
+            <div class="flex justify-end"><button type="button" onclick="closeModal('gpsTrackingModal')" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg">Close Overview</button></div>
         </div>
     </div>
 
-    <div id="cmsModal" class="modal-overlay fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="cms-title">
+    <div id="inventoryAssistantModal" class="modal-overlay fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="inventory-assistant-title">
         <div class="bg-slate-900 border border-slate-800 rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-7 relative shadow-2xl animate__animated animate__fadeInUp">
-            <button type="button" onclick="closeModal('cmsModal')" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg"></i></button>
-            <div class="flex items-center gap-2 text-indigo-400 text-xs font-mono mb-3"><i class="fa-solid fa-gears"></i> CONTENT ARCHITECTURE</div>
-            <h3 id="cms-title" class="text-2xl font-bold text-white mb-5">Custom Modular CMS Engine</h3>
-            <p class="text-sm text-slate-300 leading-relaxed mb-6">A modular content management engine designed around custom routing, reusable components, and a clear separation of application logic.</p>
-            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800">
-                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-4">Key Technical Features</h5>
+            <button type="button" onclick="closeModal('inventoryAssistantModal')" aria-label="Close modal" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg" aria-hidden="true"></i></button>
+            <div class="flex items-center gap-2 text-indigo-400 text-xs font-mono mb-3"><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i> ARTIFICIAL INTELLIGENCE / BUSINESS AUTOMATION</div>
+            <h3 id="inventory-assistant-title" class="text-2xl font-bold text-white mb-5">AI-Powered Smart Inventory Assistant</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-6">An intelligent inventory monitoring solution designed to help businesses manage stock levels more efficiently. The system monitors product quantities, identifies items running low on stock, and uses AI to generate concise restocking summaries that are automatically delivered to administrators through WhatsApp notifications.</p>
+            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800 mb-5">
+                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-4">Key Features</h5>
                 <ul class="space-y-3 text-slate-400 text-sm">
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Custom URL routing and endpoint management.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Modular template system separating presentation and backend logic.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>Structured MySQL query handling.</li>
-                    <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>File-upload validation and MIME-type checks.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Automated inventory monitoring.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Low-stock detection and alerts.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>AI-generated purchasing recommendations.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Automatic WhatsApp notifications to administrators.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Product quantity monitoring.</li>
+                    <li><i class="fa-solid fa-check text-indigo-400 mr-2" aria-hidden="true"></i>Smart restocking summaries.</li>
                 </ul>
             </div>
-            <div class="mt-7 flex justify-end"><button type="button" onclick="closeModal('cmsModal')" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg">Close Overview</button></div>
+            <div class="bg-slate-950 p-5 rounded-lg border border-slate-800 mb-6">
+                <h5 class="text-white font-semibold text-xs uppercase tracking-wider mb-3">Example Workflow</h5>
+                <p class="text-sm text-slate-400 leading-relaxed mb-4">When a product reaches its predefined minimum stock level, the system identifies the low-stock item, generates a brief purchasing summary, and sends the notification to the administrator's WhatsApp number.</p>
+                <div class="p-4 rounded-lg bg-slate-900 border border-indigo-500/30 text-slate-300 text-xs code-font whitespace-pre-line leading-relaxed">LOW STOCK ALERT
+
+The following items require restocking:
+
+1. Rice – 5 bags remaining.
+2. Vegetable Oil – 3 cartons remaining.
+3. Sugar – 2 packs remaining.
+
+Recommended Action: Restock these items to avoid running out of inventory.</div>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-7">
+                <span class="project-tech">Artificial Intelligence</span>
+                <span class="project-tech">PHP</span>
+                <span class="project-tech">MySQL</span>
+                <span class="project-tech">WhatsApp Automation</span>
+                <span class="project-tech">REST APIs</span>
+                <span class="project-tech">JavaScript</span>
+            </div>
+            <div class="flex justify-end"><button type="button" onclick="closeModal('inventoryAssistantModal')" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-lg">Close Overview</button></div>
         </div>
     </div>
 
@@ -903,22 +1030,139 @@
                 }
             });
 
-            // Contact form opens the visitor's default email application.
-            document.getElementById('contact-form').addEventListener('submit', event => {
+            // Official contact details (single source of truth for script handlers)
+            const CONTACT_INFO = {
+                fullName: 'Muhammad Ibrahim Musa',
+                email: 'clon47@protonmail.com',
+                whatsappDisplay: '+2348160460663',
+                whatsappNumber: '2348160460663',
+                github: 'https://github.com/ibrahari2019-max',
+                linkedin: 'https://www.linkedin.com/in/muhammad-ibrahim-musa-37538b447/',
+                portfolio: 'https://baba-kurama.vercel.app/'
+            };
+
+            // Contact form validation and WhatsApp enquiry integration.
+            const contactForm = document.getElementById('contact-form');
+            const nameInput = document.getElementById('user-name');
+            const emailInput = document.getElementById('user-email');
+            const messageInput = document.getElementById('user-message');
+            const nameError = document.getElementById('error-name');
+            const emailError = document.getElementById('error-email');
+            const messageError = document.getElementById('error-message');
+            const submitBtn = document.getElementById('submit-btn');
+            const submitBtnText = document.getElementById('submit-btn-text');
+            const formNotification = document.getElementById('form-notification');
+            const fallbackLink = document.getElementById('whatsapp-fallback-link');
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+            function setFieldError(input, errorEl, text) {
+                if (text) {
+                    input.classList.remove('border-slate-800');
+                    input.classList.add('border-red-500');
+                    input.setAttribute('aria-invalid', 'true');
+                    errorEl.textContent = text;
+                    errorEl.classList.remove('hidden');
+                } else {
+                    input.classList.remove('border-red-500');
+                    input.classList.add('border-slate-800');
+                    input.removeAttribute('aria-invalid');
+                    errorEl.textContent = '';
+                    errorEl.classList.add('hidden');
+                }
+            }
+
+            [
+                [nameInput, nameError],
+                [emailInput, emailError],
+                [messageInput, messageError]
+            ].forEach(([input, errorEl]) => {
+                input.addEventListener('input', () => {
+                    if (!errorEl.classList.contains('hidden')) {
+                        setFieldError(input, errorEl, '');
+                    }
+                });
+            });
+
+            contactForm.addEventListener('submit', event => {
                 event.preventDefault();
 
-                const name = document.getElementById('user-name').value.trim();
-                const email = document.getElementById('user-email').value.trim();
-                const message = document.getElementById('user-message').value.trim();
+                const name = nameInput.value.trim();
+                const email = emailInput.value.trim();
+                const message = messageInput.value.trim();
 
-                if (!name || !email || !message) return;
+                let firstInvalid = null;
 
-                const subject = encodeURIComponent(`Portfolio Enquiry from ${name}`);
-                const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nProject Brief:\n${message}`);
-                const mailto = `mailto:muhammadibrahimmusa.dev@gmail.com?subject=${subject}&body=${body}`;
+                if (!name) {
+                    setFieldError(nameInput, nameError, 'Please enter your full name.');
+                    firstInvalid = firstInvalid || nameInput;
+                } else {
+                    setFieldError(nameInput, nameError, '');
+                }
 
-                document.getElementById('form-notification').classList.remove('hidden');
-                window.location.href = mailto;
+                if (!email) {
+                    setFieldError(emailInput, emailError, 'Please enter your email address.');
+                    firstInvalid = firstInvalid || emailInput;
+                } else if (!emailPattern.test(email)) {
+                    setFieldError(emailInput, emailError, 'Please enter a valid email address.');
+                    firstInvalid = firstInvalid || emailInput;
+                } else {
+                    setFieldError(emailInput, emailError, '');
+                }
+
+                if (!message) {
+                    setFieldError(messageInput, messageError, 'Please provide a brief description of your project.');
+                    firstInvalid = firstInvalid || messageInput;
+                } else {
+                    setFieldError(messageInput, messageError, '');
+                }
+
+                if (firstInvalid) {
+                    formNotification.classList.add('hidden');
+                    firstInvalid.focus();
+                    return;
+                }
+
+                const whatsappMessage = `NEW PROJECT ENQUIRY
+
+Hello ${CONTACT_INFO.fullName},
+
+You have received a new project enquiry through your portfolio website.
+
+CLIENT INFORMATION
+
+Full Name: ${name}
+
+Email Address: ${email}
+
+PROJECT BRIEF
+
+${message}
+
+Please review this enquiry and get back to the client.
+
+Thank you.`;
+
+                const whatsappURL = `https://wa.me/${CONTACT_INFO.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+                submitBtn.disabled = true;
+                submitBtnText.textContent = 'Opening WhatsApp...';
+
+                fallbackLink.href = whatsappURL;
+                formNotification.classList.remove('hidden');
+
+                const navLink = document.createElement('a');
+                navLink.href = whatsappURL;
+                navLink.target = '_blank';
+                navLink.rel = 'noopener noreferrer';
+                navLink.style.display = 'none';
+                document.body.appendChild(navLink);
+                navLink.click();
+                navLink.remove();
+
+                window.setTimeout(() => {
+                    submitBtn.disabled = false;
+                    submitBtnText.textContent = 'Send Message';
+                }, 1500);
             });
         });
 
